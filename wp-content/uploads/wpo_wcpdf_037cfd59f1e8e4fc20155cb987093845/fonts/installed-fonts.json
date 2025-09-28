@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/OpenSans-Normal",
+        "bold": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/OpenSans-Bold",
+        "italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/OpenSans-Italic",
+        "bold_italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/Segoe-Normal",
+        "bold": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/Segoe-Bold",
+        "italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/Segoe-Italic",
+        "bold_italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/RobotoSlab-Normal",
+        "bold": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/RobotoSlab-Bold",
+        "italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/currencies",
+        "bold": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/currencies",
+        "italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/currencies",
+        "bold_italic": "E:\/wamp64\/www\/wp_project\/wordpress\/wp-content\/uploads\/wpo_wcpdf_037cfd59f1e8e4fc20155cb987093845\/fonts\/currencies"
+    }
+}

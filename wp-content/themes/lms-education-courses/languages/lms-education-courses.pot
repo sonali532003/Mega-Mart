@@ -1,0 +1,3162 @@
+# Copyright (C) 2025 VWThemes
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: LMS Education Courses 0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/lms-education-courses\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-05-24T15:56:51+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: lms-education-courses\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/block-patterns/block-patterns.php:16
+msgid "LMS Education Courses"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+#: functions.php:584
+msgid "https://www.vwthemes.com/products/free-lms-wordpress-theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "LMS Education Courses is a website template designed especially for schools and education related websites. Its a special design that helps you create an online space for learning, just like a classroom but on the internet. Imagine it as a tool that turns your website into an interactive and organized learning hub. With this theme, you can easily offer different courses, like you would in a real school, making it perfect for teachers, tutors, or anyone who wants to share knowledge. This theme is compatible with Tutor LMS Plugin and Woocommerce plugin. This theme can be used by university, high school, school management system,learning management system, e-learning, online lessons,lms dashboard ,moodle, online classes, Online Learning Platform, training, e-learning, virtual classroom, educational portal, training center, coaching platform, skill development, academy ,udemy. Whether you are a teacher, instructor, trainer, tutor or mentor, this theme works well for everyone. This is online student portal that provides excellent working with advance online courses sell feature. The theme provides a user-friendly setup, so you dont need to be a tech expert to use it. Its designed to be as easy as possible, even if youre not familiar with complicated website stuff. The coolest part is that your students can access the courses from anywhere, anytime. Its like carrying a school in your pocket! The theme also helps you keep things organized – you can have different sections for various subjects, assignments, and even a way for students to interact with each other. This theme is a fantastic way to bring education to the digital world, making it accessible and enjoyable for everyone interested in expanding their knowledge. So, if you want to create an online learning space hassle-free, this theme is your go-to tool. Demo: https://www.vwthemes.net/vw-lms-education-courses/"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "VWThemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.vwthemes.com/"
+msgstr ""
+
+#: 404.php:13
+#: inc/customizer.php:2356
+msgid "404 Not Found"
+msgstr ""
+
+#: 404.php:14
+#: inc/customizer.php:2370
+msgid "Looks like you have taken a wrong turn, Dont worry, it happens to the best of us."
+msgstr ""
+
+#: 404.php:17
+#: inc/customizer.php:2383
+msgid "Go Back"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:30
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:70
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:77
+#: inc/customizer.php:1993
+msgid "Leave a Reply"
+msgstr ""
+
+#: comments.php:78
+#: inc/customizer.php:2007
+msgid "Post Comment"
+msgstr ""
+
+#: footer.php:13
+msgid "Footer"
+msgstr ""
+
+#: footer.php:47
+#: sidebar.php:12
+msgid "Search"
+msgstr ""
+
+#: footer.php:58
+#: sidebar.php:16
+msgid "Archives"
+msgstr ""
+
+#: footer.php:71
+#: sidebar.php:22
+msgid "Meta"
+msgstr ""
+
+#: footer.php:86
+#: sidebar.php:30
+msgid "Categories"
+msgstr ""
+
+#: footer.php:100
+msgid "By VWThemes"
+msgstr ""
+
+#: footer.php:108
+#: footer.php:110
+#: footer.php:112
+msgid "Scroll Up"
+msgstr ""
+
+#: functions.php:56
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:93
+msgid "Thank you for choosing LMS Education Courses. Would like to have you on our Welcome page so that you can read all the benefits of our LMS Education Courses."
+msgstr ""
+
+#: functions.php:94
+msgid "GET STARTED"
+msgstr ""
+
+#: functions.php:95
+msgid "VIEW DEMO"
+msgstr ""
+
+#: functions.php:96
+#: inc/customizer.php:2934
+msgid "UPGRADE PRO"
+msgstr ""
+
+#: functions.php:97
+msgid "THEME BUNDLE"
+msgstr ""
+
+#: functions.php:104
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:105
+msgid "Appears on blog page sidebar"
+msgstr ""
+
+#: functions.php:114
+msgid "Page Sidebar"
+msgstr ""
+
+#: functions.php:115
+msgid "Appears on page sidebar"
+msgstr ""
+
+#: functions.php:124
+msgid "Sidebar 3"
+msgstr ""
+
+#: functions.php:125
+msgid "Appears on Blog Page sidebar"
+msgstr ""
+
+#: functions.php:134
+msgid "Footer Navigation 1"
+msgstr ""
+
+#: functions.php:135
+msgid "Appears on footer 1"
+msgstr ""
+
+#: functions.php:144
+msgid "Footer Navigation 2"
+msgstr ""
+
+#: functions.php:145
+msgid "Appears on footer 2"
+msgstr ""
+
+#: functions.php:154
+msgid "Footer Navigation 3"
+msgstr ""
+
+#: functions.php:155
+msgid "Appears on footer 3"
+msgstr ""
+
+#: functions.php:164
+msgid "Footer Navigation 4"
+msgstr ""
+
+#: functions.php:165
+msgid "Appears on footer 4"
+msgstr ""
+
+#: functions.php:174
+msgid "Shop Page Sidebar"
+msgstr ""
+
+#: functions.php:175
+msgid "Appears on shop page"
+msgstr ""
+
+#: functions.php:184
+msgid "Single Product Sidebar"
+msgstr ""
+
+#: functions.php:185
+msgid "Appears on single product page"
+msgstr ""
+
+#: functions.php:194
+msgid "Footer Social Icon"
+msgstr ""
+
+#: functions.php:195
+msgid "Appears on right side footer"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: functions.php:520
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: functions.php:575
+msgid "https://preview.vwthemesdemo.com/docs/free-lms-education-courses/"
+msgstr ""
+
+#: functions.php:576
+msgid "https://wordpress.org/support/theme/lms-education-courses/"
+msgstr ""
+
+#: functions.php:577
+msgid "https://wordpress.org/support/theme/lms-education-courses/reviews/"
+msgstr ""
+
+#: functions.php:578
+msgid "https://www.vwthemes.com/products/lms-education-wordpress-theme"
+msgstr ""
+
+#: functions.php:579
+msgid "https://www.vwthemes.net/vw-lms-education-courses/"
+msgstr ""
+
+#: functions.php:580
+msgid "https://preview.vwthemesdemo.com/docs/vw-lms-education-courses-pro/"
+msgstr ""
+
+#: functions.php:581
+msgid "https://www.vwthemes.com/faqs/"
+msgstr ""
+
+#: functions.php:582
+msgid "https://developer.wordpress.org/themes/advanced-topics/child-themes/"
+msgstr ""
+
+#: functions.php:583
+msgid "https://www.vwthemes.com/contact/"
+msgstr ""
+
+#: functions.php:585
+msgid "https://www.vwthemes.com/products/wp-theme-bundle"
+msgstr ""
+
+#: functions.php:586
+msgid "https://preview.vwthemesdemo.com/docs/theme-bundle/"
+msgstr ""
+
+#: functions.php:590
+msgid "LMS Education Courses WordPress Theme"
+msgstr ""
+
+#: header.php:30
+msgid "Skip to content"
+msgstr ""
+
+#: image.php:32
+#: image.php:59
+#: image.php:85
+#: image.php:111
+#: image.php:139
+#: image.php:169
+#: image.php:196
+#: single.php:37
+#: single.php:69
+#: single.php:100
+#: single.php:131
+#: single.php:164
+#: single.php:199
+#: single.php:231
+msgid "Previous page"
+msgstr ""
+
+#: image.php:33
+#: image.php:60
+#: image.php:86
+#: image.php:112
+#: image.php:140
+#: image.php:170
+#: image.php:197
+#: single.php:38
+#: single.php:70
+#: single.php:101
+#: single.php:132
+#: single.php:165
+#: single.php:200
+#: single.php:232
+msgid "Next page"
+msgstr ""
+
+#: image.php:34
+#: image.php:61
+#: image.php:87
+#: image.php:113
+#: image.php:141
+#: image.php:171
+#: image.php:198
+#: single.php:39
+#: single.php:71
+#: single.php:102
+#: single.php:133
+#: single.php:166
+#: single.php:201
+#: single.php:233
+msgid "Page"
+msgstr ""
+
+#: inc/block-patterns/block-patterns.php:27
+msgid "Banner Section"
+msgstr ""
+
+#: inc/block-patterns/block-patterns.php:36
+#: inc/customizer.php:512
+#: inc/getstart/getstart.php:142
+msgid "Degree and Courses Section"
+msgstr ""
+
+#: inc/customizer.php:42
+msgid "Homepage Settings"
+msgstr ""
+
+#: inc/customizer.php:52
+msgid "Header Background Color"
+msgstr ""
+
+#: inc/customizer.php:63
+msgid "Header Image Position"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Top Left"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Top"
+msgstr ""
+
+#: inc/customizer.php:68
+msgid "Top Right"
+msgstr ""
+
+#: inc/customizer.php:69
+#: inc/customizer.php:896
+#: inc/customizer.php:912
+#: inc/customizer.php:1114
+#: inc/customizer.php:2336
+#: inc/customizer.php:2796
+msgid "Left"
+msgstr ""
+
+#: inc/customizer.php:70
+#: inc/customizer.php:897
+#: inc/customizer.php:913
+#: inc/customizer.php:1116
+#: inc/customizer.php:2338
+msgid "Center"
+msgstr ""
+
+#: inc/customizer.php:71
+#: inc/customizer.php:898
+#: inc/customizer.php:914
+#: inc/customizer.php:1115
+#: inc/customizer.php:2337
+#: inc/customizer.php:2797
+msgid "Right"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Bottom Left"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Bottom"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Bottom Right"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Topbar Section"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "Show / Hide Search"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Show / Hide Log In Button"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Button"
+msgstr ""
+
+#: inc/customizer.php:111
+#: template-parts/header/top-bar.php:65
+msgid "Log In / Register"
+msgstr ""
+
+#: inc/customizer.php:124
+#: inc/customizer.php:223
+msgid "Add Button URL"
+msgstr ""
+
+#: inc/customizer.php:132
+#: inc/getstart/getstart.php:139
+msgid "Slider Settings"
+msgstr ""
+
+#: inc/customizer.php:134
+msgid "Free theme has 3 slides options, For unlimited slides and more options </br> <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/lms-education-wordpress-theme\">GET PRO</a>"
+msgstr ""
+
+#: inc/customizer.php:143
+msgid "Show / Hide Slider"
+msgstr ""
+
+#: inc/customizer.php:152
+msgid "Add Tutor Count"
+msgstr ""
+
+#: inc/customizer.php:154
+msgid "More Than 1k+ Tutors"
+msgstr ""
+
+#: inc/customizer.php:165
+msgid "Add Certified Count"
+msgstr ""
+
+#: inc/customizer.php:167
+msgid "239+"
+msgstr ""
+
+#: inc/customizer.php:178
+msgid "Add Certified Text"
+msgstr ""
+
+#: inc/customizer.php:180
+msgid "Certified Teachers"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Select Slider Page"
+msgstr ""
+
+#: inc/customizer.php:199
+msgid "Slider image size (1400 x 550)"
+msgstr ""
+
+#: inc/customizer.php:210
+msgid "Add Slider Button Text"
+msgstr ""
+
+#: inc/customizer.php:212
+msgid "Get Start"
+msgstr ""
+
+#: inc/customizer.php:235
+msgid "Slider Content Padding Top Bottom"
+msgstr ""
+
+#: inc/customizer.php:236
+#: inc/customizer.php:250
+msgid "Enter a value in %. Example:20%"
+msgstr ""
+
+#: inc/customizer.php:238
+#: inc/customizer.php:252
+msgid "50%"
+msgstr ""
+
+#: inc/customizer.php:249
+msgid "Slider Content Padding Left Right"
+msgstr ""
+
+#: inc/customizer.php:265
+msgid "Slider Excerpt length"
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Slider Transition Speed"
+msgstr ""
+
+#: inc/customizer.php:292
+msgid "Slider Height"
+msgstr ""
+
+#: inc/customizer.php:293
+msgid "Specify the slider height (px)."
+msgstr ""
+
+#: inc/customizer.php:295
+msgid "500px"
+msgstr ""
+
+#: inc/customizer.php:307
+msgid "Slider Image Opacity"
+msgstr ""
+
+#: inc/customizer.php:312
+#: inc/getstart/getstart.php:245
+msgid "0"
+msgstr ""
+
+#: inc/customizer.php:313
+msgid "0.1"
+msgstr ""
+
+#: inc/customizer.php:314
+msgid "0.2"
+msgstr ""
+
+#: inc/customizer.php:315
+msgid "0.3"
+msgstr ""
+
+#: inc/customizer.php:316
+msgid "0.4"
+msgstr ""
+
+#: inc/customizer.php:317
+msgid "0.5"
+msgstr ""
+
+#: inc/customizer.php:318
+msgid "0.6"
+msgstr ""
+
+#: inc/customizer.php:319
+msgid "0.7"
+msgstr ""
+
+#: inc/customizer.php:320
+msgid "0.8"
+msgstr ""
+
+#: inc/customizer.php:321
+msgid "0.9"
+msgstr ""
+
+#: inc/customizer.php:331
+msgid "Slider Image Overlay"
+msgstr ""
+
+#: inc/customizer.php:340
+msgid "Slider Image Overlay Color"
+msgstr ""
+
+#: inc/customizer.php:350
+msgid "Show / Hide Slider Arrows"
+msgstr ""
+
+#: inc/customizer.php:360
+msgid "Add Slider Prev Icon"
+msgstr ""
+
+#: inc/customizer.php:373
+msgid "Add Slider Next Icon"
+msgstr ""
+
+#: inc/customizer.php:385
+msgid "Banner Image"
+msgstr ""
+
+#: inc/customizer.php:387
+msgid "Use a image with dimensions of (850px x 550px) for optimal display."
+msgstr ""
+
+#: inc/customizer.php:392
+msgid "Category Section"
+msgstr ""
+
+#: inc/customizer.php:393
+#: inc/customizer.php:423
+#: inc/customizer.php:453
+#: inc/customizer.php:483
+#: inc/customizer.php:546
+#: inc/customizer.php:576
+#: inc/customizer.php:606
+#: inc/customizer.php:636
+#: inc/customizer.php:666
+#: inc/customizer.php:696
+#: inc/customizer.php:726
+msgid "<p class=\"premium-opt\">Premium Theme Features</p>"
+msgstr ""
+
+#: inc/customizer.php:403
+msgid ""
+"<p>1. More options for category section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for category section.</p>"
+msgstr ""
+
+#: inc/customizer.php:422
+msgid "Courses Section"
+msgstr ""
+
+#: inc/customizer.php:433
+msgid ""
+"<p>1. More options for courses section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for courses section.</p>"
+msgstr ""
+
+#: inc/customizer.php:452
+msgid "\tOur Partner Section"
+msgstr ""
+
+#: inc/customizer.php:463
+msgid ""
+"<p>1. More options for our partner section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for our partner section.</p>"
+msgstr ""
+
+#: inc/customizer.php:482
+msgid "Our Philosophy Section"
+msgstr ""
+
+#: inc/customizer.php:493
+msgid ""
+"<p>1. More options for our philosophy section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for our philosophy section.</p>"
+msgstr ""
+
+#: inc/customizer.php:513
+msgid "For more options of the degree and courses section </br> <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/lms-education-wordpress-theme\">GET PRO</a>"
+msgstr ""
+
+#: inc/customizer.php:522
+msgid "Add Section Text"
+msgstr ""
+
+#: inc/customizer.php:524
+msgid "Degree and Courses"
+msgstr ""
+
+#: inc/customizer.php:535
+msgid "Add Section Heading"
+msgstr ""
+
+#: inc/customizer.php:537
+msgid "Top Degree and Courses That Fit Your Life"
+msgstr ""
+
+#: inc/customizer.php:545
+msgid "Event Section"
+msgstr ""
+
+#: inc/customizer.php:556
+msgid ""
+"<p>1. More options for event section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for event section.</p>"
+msgstr ""
+
+#: inc/customizer.php:575
+msgid "Free Courses Section"
+msgstr ""
+
+#: inc/customizer.php:586
+msgid ""
+"<p>1. More options for free courses section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for free courses section.</p>"
+msgstr ""
+
+#: inc/customizer.php:605
+msgid "Testimonials Section"
+msgstr ""
+
+#: inc/customizer.php:616
+msgid ""
+"<p>1. More options for testimonials section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for testimonials section.</p>"
+msgstr ""
+
+#: inc/customizer.php:635
+msgid "Why Choose Us Section"
+msgstr ""
+
+#: inc/customizer.php:646
+msgid ""
+"<p>1. More options for why choose us section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for why choose us section.</p>"
+msgstr ""
+
+#: inc/customizer.php:665
+msgid "Instructor Section"
+msgstr ""
+
+#: inc/customizer.php:676
+msgid ""
+"<p>1. More options for instructor section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for instructor section.</p>"
+msgstr ""
+
+#: inc/customizer.php:695
+msgid "Blog Section"
+msgstr ""
+
+#: inc/customizer.php:706
+msgid ""
+"<p>1. More options for blog section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for blog section.</p>"
+msgstr ""
+
+#: inc/customizer.php:725
+msgid "Newsletter Section"
+msgstr ""
+
+#: inc/customizer.php:736
+msgid ""
+"<p>1. More options for newsletter section.</p>\n"
+"\t\t\t<p>2. Unlimited images options.</p>\n"
+"\t\t\t<p>3. Color options for newsletter section.</p>"
+msgstr ""
+
+#: inc/customizer.php:755
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/customizer.php:757
+msgid "For more options of the footer section </br> <a class=\"go-pro-btn\" target=\"blank\" href=\"https://www.vwthemes.com/products/lms-education-wordpress-theme\">GET PRO</a>"
+msgstr ""
+
+#: inc/customizer.php:772
+msgid "Show / Hide Footer"
+msgstr ""
+
+#: inc/customizer.php:781
+msgid "Footer Heading Font Size"
+msgstr ""
+
+#: inc/customizer.php:796
+msgid "Heading Letter Spacing"
+msgstr ""
+
+#: inc/customizer.php:813
+msgid "Heading Text Transform"
+msgstr ""
+
+#: inc/customizer.php:815
+#: inc/customizer.php:1568
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer.php:816
+#: inc/customizer.php:1569
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer.php:817
+#: inc/customizer.php:1570
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer.php:829
+msgid "Heading Font Weight"
+msgstr ""
+
+#: inc/customizer.php:832
+msgid "100"
+msgstr ""
+
+#: inc/customizer.php:833
+msgid "200"
+msgstr ""
+
+#: inc/customizer.php:834
+msgid "300"
+msgstr ""
+
+#: inc/customizer.php:835
+msgid "400"
+msgstr ""
+
+#: inc/customizer.php:836
+msgid "500"
+msgstr ""
+
+#: inc/customizer.php:837
+msgid "600"
+msgstr ""
+
+#: inc/customizer.php:838
+msgid "700"
+msgstr ""
+
+#: inc/customizer.php:839
+msgid "800"
+msgstr ""
+
+#: inc/customizer.php:840
+msgid "900"
+msgstr ""
+
+#: inc/customizer.php:849
+msgid "Footer style"
+msgstr ""
+
+#: inc/customizer.php:854
+msgid "Style 1"
+msgstr ""
+
+#: inc/customizer.php:855
+msgid "Style 2"
+msgstr ""
+
+#: inc/customizer.php:856
+msgid "Style 3"
+msgstr ""
+
+#: inc/customizer.php:857
+msgid "Style 4"
+msgstr ""
+
+#: inc/customizer.php:858
+msgid "Style 5"
+msgstr ""
+
+#: inc/customizer.php:867
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/customizer.php:877
+msgid "Footer Top Bottom Padding"
+msgstr ""
+
+#: inc/customizer.php:878
+#: inc/customizer.php:971
+#: inc/customizer.php:1028
+#: inc/customizer.php:1042
+#: inc/customizer.php:1070
+#: inc/customizer.php:1328
+#: inc/customizer.php:1342
+#: inc/customizer.php:1479
+#: inc/customizer.php:1518
+#: inc/customizer.php:1532
+#: inc/customizer.php:1546
+#: inc/customizer.php:2435
+#: inc/customizer.php:2449
+#: inc/customizer.php:2463
+#: inc/customizer.php:2477
+#: inc/customizer.php:2672
+#: inc/customizer.php:2686
+#: inc/customizer.php:2750
+#: inc/customizer.php:2764
+#: inc/customizer.php:2778
+#: inc/customizer.php:2807
+#: inc/customizer.php:2821
+#: inc/logo/logo-resizer.php:41
+#: inc/logo/logo-resizer.php:54
+#: inc/logo/logo-resizer.php:67
+#: inc/logo/logo-resizer.php:81
+#: inc/logo/logo-resizer.php:106
+#: inc/logo/logo-resizer.php:143
+msgid "Enter a value in pixels. Example:20px"
+msgstr ""
+
+#: inc/customizer.php:880
+#: inc/customizer.php:973
+#: inc/customizer.php:1030
+#: inc/customizer.php:1044
+#: inc/customizer.php:1058
+#: inc/customizer.php:1072
+#: inc/customizer.php:1330
+#: inc/customizer.php:1344
+#: inc/customizer.php:1481
+#: inc/customizer.php:1520
+#: inc/customizer.php:1534
+#: inc/customizer.php:1548
+#: inc/customizer.php:2437
+#: inc/customizer.php:2451
+#: inc/customizer.php:2465
+#: inc/customizer.php:2479
+#: inc/customizer.php:2674
+#: inc/customizer.php:2688
+#: inc/customizer.php:2752
+#: inc/customizer.php:2766
+#: inc/customizer.php:2780
+#: inc/customizer.php:2809
+#: inc/customizer.php:2823
+#: inc/logo/logo-resizer.php:43
+#: inc/logo/logo-resizer.php:56
+#: inc/logo/logo-resizer.php:69
+#: inc/logo/logo-resizer.php:83
+#: inc/logo/logo-resizer.php:108
+#: inc/logo/logo-resizer.php:145
+msgid "10px"
+msgstr ""
+
+#: inc/customizer.php:893
+msgid "Footer Widget Heading"
+msgstr ""
+
+#: inc/customizer.php:909
+msgid "Footer Widget Content"
+msgstr ""
+
+#: inc/customizer.php:923
+msgid "Copyright Text"
+msgstr ""
+
+#: inc/customizer.php:925
+msgid "Copyright 2021, ....."
+msgstr ""
+
+#: inc/customizer.php:937
+msgid "Show / Hide Copyright"
+msgstr ""
+
+#: inc/customizer.php:947
+msgid "Copyright Alignment"
+msgstr ""
+
+#: inc/customizer.php:961
+msgid "Copyright Background Color"
+msgstr ""
+
+#: inc/customizer.php:970
+msgid "Copyright Font Size"
+msgstr ""
+
+#: inc/customizer.php:985
+msgid "Show / Hide Scroll to Top"
+msgstr ""
+
+#: inc/customizer.php:1001
+msgid "Scroll To Top"
+msgstr ""
+
+#: inc/customizer.php:1015
+msgid "Add Scroll to Top Icon"
+msgstr ""
+
+#: inc/customizer.php:1027
+#: inc/customizer.php:2434
+msgid "Icon Font Size"
+msgstr ""
+
+#: inc/customizer.php:1041
+msgid "Icon Top Bottom Padding"
+msgstr ""
+
+#: inc/customizer.php:1055
+#: inc/customizer.php:2462
+msgid "Icon Width"
+msgstr ""
+
+#: inc/customizer.php:1056
+msgid "Enter a value in pixels Example:20px"
+msgstr ""
+
+#: inc/customizer.php:1069
+#: inc/customizer.php:2476
+msgid "Icon Height"
+msgstr ""
+
+#: inc/customizer.php:1084
+msgid "Icon Border Radius"
+msgstr ""
+
+#: inc/customizer.php:1101
+msgid "Show / Hide Footer Social Icon"
+msgstr ""
+
+#: inc/customizer.php:1111
+msgid "Social Icon Alignment "
+msgstr ""
+
+#: inc/customizer.php:1122
+msgid "Blog Post Settings"
+msgstr ""
+
+#: inc/customizer.php:1129
+msgid "Post Settings"
+msgstr ""
+
+#: inc/customizer.php:1146
+msgid "Blog Post Layouts"
+msgstr ""
+
+#: inc/customizer.php:1160
+msgid "Post Sidebar Layout"
+msgstr ""
+
+#: inc/customizer.php:1161
+msgid "Here you can change the sidebar layout for posts. "
+msgstr ""
+
+#: inc/customizer.php:1164
+#: inc/customizer.php:2273
+#: inc/customizer.php:2597
+#: inc/customizer.php:2626
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/customizer.php:1165
+#: inc/customizer.php:2274
+#: inc/customizer.php:2598
+#: inc/customizer.php:2627
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/customizer.php:1166
+#: inc/customizer.php:2275
+msgid "One Column"
+msgstr ""
+
+#: inc/customizer.php:1167
+msgid "Three Columns"
+msgstr ""
+
+#: inc/customizer.php:1168
+msgid "Four Columns"
+msgstr ""
+
+#: inc/customizer.php:1169
+msgid "Grid Layout"
+msgstr ""
+
+#: inc/customizer.php:1179
+#: inc/customizer.php:1656
+#: inc/customizer.php:1794
+#: inc/customizer.php:2039
+msgid "Add Post Date Icon"
+msgstr ""
+
+#: inc/customizer.php:1192
+#: inc/customizer.php:1646
+#: inc/customizer.php:2052
+msgid "Show / Hide Post Date"
+msgstr ""
+
+#: inc/customizer.php:1202
+#: inc/customizer.php:1679
+#: inc/customizer.php:1817
+#: inc/customizer.php:2062
+msgid "Add Author Icon"
+msgstr ""
+
+#: inc/customizer.php:1215
+#: inc/customizer.php:1669
+#: inc/customizer.php:1830
+#: inc/customizer.php:2075
+msgid "Show / Hide Author"
+msgstr ""
+
+#: inc/customizer.php:1225
+#: inc/customizer.php:1702
+#: inc/customizer.php:1840
+#: inc/customizer.php:2085
+msgid "Add Comments Icon"
+msgstr ""
+
+#: inc/customizer.php:1238
+#: inc/customizer.php:1692
+#: inc/customizer.php:1853
+#: inc/customizer.php:2121
+msgid "Show / Hide Comments"
+msgstr ""
+
+#: inc/customizer.php:1248
+#: inc/customizer.php:1725
+#: inc/customizer.php:1863
+#: inc/customizer.php:2108
+msgid "Add Time Icon"
+msgstr ""
+
+#: inc/customizer.php:1261
+#: inc/customizer.php:1715
+#: inc/customizer.php:1876
+#: inc/customizer.php:2098
+msgid "Show / Hide Time"
+msgstr ""
+
+#: inc/customizer.php:1271
+#: inc/customizer.php:1749
+#: inc/customizer.php:2131
+msgid "Show / Hide Featured Image"
+msgstr ""
+
+#: inc/customizer.php:1281
+msgid "Featured Image Border Radius"
+msgstr ""
+
+#: inc/customizer.php:1297
+msgid "Featured Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:1314
+msgid "Blog Post Featured Image Dimension"
+msgstr ""
+
+#: inc/customizer.php:1317
+msgid "Default"
+msgstr ""
+
+#: inc/customizer.php:1318
+msgid "Custom Image Size"
+msgstr ""
+
+#: inc/customizer.php:1327
+msgid "Featured Image Custom Width"
+msgstr ""
+
+#: inc/customizer.php:1341
+msgid "Featured Image Custom Height"
+msgstr ""
+
+#: inc/customizer.php:1358
+msgid "Excerpt length"
+msgstr ""
+
+#: inc/customizer.php:1374
+#: inc/customizer.php:1737
+#: inc/customizer.php:1932
+#: inc/customizer.php:2140
+msgid "Add Meta Separator"
+msgstr ""
+
+#: inc/customizer.php:1375
+#: inc/customizer.php:1738
+#: inc/customizer.php:1933
+#: inc/customizer.php:2141
+msgid "Add the seperator for meta box. Example: \"|\", \"/\", etc."
+msgstr ""
+
+#: inc/customizer.php:1387
+msgid "Post Content"
+msgstr ""
+
+#: inc/customizer.php:1390
+#: inc/customizer.php:2197
+msgid "Content"
+msgstr ""
+
+#: inc/customizer.php:1391
+#: inc/customizer.php:2198
+msgid "Excerpt"
+msgstr ""
+
+#: inc/customizer.php:1392
+#: inc/customizer.php:2199
+msgid "No Content"
+msgstr ""
+
+#: inc/customizer.php:1403
+msgid "Display Blog Posts"
+msgstr ""
+
+#: inc/customizer.php:1406
+#: inc/customizer.php:2156
+msgid "Into Blocks"
+msgstr ""
+
+#: inc/customizer.php:1407
+#: inc/customizer.php:2157
+msgid "Without Blocks"
+msgstr ""
+
+#: inc/customizer.php:1417
+msgid "Show / Hide Blog Pagination"
+msgstr ""
+
+#: inc/customizer.php:1426
+#: inc/customizer.php:2179
+msgid "Add Excerpt Suffix"
+msgstr ""
+
+#: inc/customizer.php:1428
+#: inc/customizer.php:2181
+msgid "[...]"
+msgstr ""
+
+#: inc/customizer.php:1441
+msgid "Blog Pagination"
+msgstr ""
+
+#: inc/customizer.php:1443
+msgid "Numeric"
+msgstr ""
+
+#: inc/customizer.php:1444
+msgid "Older Posts/Newer Posts"
+msgstr ""
+
+#: inc/customizer.php:1449
+msgid "Button Settings"
+msgstr ""
+
+#: inc/customizer.php:1460
+#: inc/customizer.php:1466
+#: inc/customizer.php:1770
+#: inc/customizer.php:1776
+#: inc/customizer.php:2162
+#: inc/customizer.php:2168
+#: template-parts/content-audio.php:74
+#: template-parts/content-gallery.php:63
+#: template-parts/content-image.php:61
+#: template-parts/content-image.php:108
+#: template-parts/content-image.php:154
+#: template-parts/content-video.php:74
+#: template-parts/content.php:63
+#: template-parts/content.php:111
+#: template-parts/content.php:158
+#: template-parts/grid-layout.php:64
+#: template-parts/related-posts.php:84
+msgid "Read More"
+msgstr ""
+
+#: inc/customizer.php:1464
+#: inc/customizer.php:1774
+#: inc/customizer.php:2166
+#: inc/customizer.php:2381
+msgid "Add Button Text"
+msgstr ""
+
+#: inc/customizer.php:1478
+msgid "Button Font Size"
+msgstr ""
+
+#: inc/customizer.php:1501
+msgid "Button Border Radius"
+msgstr ""
+
+#: inc/customizer.php:1517
+msgid "Button Top Bottom Padding"
+msgstr ""
+
+#: inc/customizer.php:1531
+msgid "Button Left Right Padding"
+msgstr ""
+
+#: inc/customizer.php:1545
+msgid "Button Letter Spacing"
+msgstr ""
+
+#: inc/customizer.php:1566
+msgid "Button Text Transform"
+msgstr ""
+
+#: inc/customizer.php:1577
+msgid "Related Posts Settings"
+msgstr ""
+
+#: inc/customizer.php:1593
+#: inc/customizer.php:1604
+msgid "Related Post"
+msgstr ""
+
+#: inc/customizer.php:1602
+msgid "Add Related Post Title"
+msgstr ""
+
+#: inc/customizer.php:1615
+msgid "Add Related Post Count"
+msgstr ""
+
+#: inc/customizer.php:1617
+#: inc/getstart/getstart.php:244
+#: inc/getstart/getstart.php:249
+msgid "3"
+msgstr ""
+
+#: inc/customizer.php:1629
+msgid "Related Posts Excerpt length"
+msgstr ""
+
+#: inc/customizer.php:1759
+msgid "Related post Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:1784
+msgid "Single Post Settings"
+msgstr ""
+
+#: inc/customizer.php:1807
+msgid "Show / Hide Date"
+msgstr ""
+
+#: inc/customizer.php:1886
+msgid "Show / Hide Tags"
+msgstr ""
+
+#: inc/customizer.php:1896
+#: inc/customizer.php:1954
+msgid "Show / Hide Breadcrumb"
+msgstr ""
+
+#: inc/customizer.php:1907
+msgid "Show / Hide Category"
+msgstr ""
+
+#: inc/customizer.php:1917
+msgid "Single post Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:1944
+msgid "Show / Hide Post Navigation"
+msgstr ""
+
+#: inc/customizer.php:1964
+#: inc/customizer.php:1977
+msgid "Post Navigation Text"
+msgstr ""
+
+#: inc/customizer.php:1966
+msgid "PREVIOUS"
+msgstr ""
+
+#: inc/customizer.php:1979
+msgid "NEXT"
+msgstr ""
+
+#: inc/customizer.php:1991
+msgid "Add Comment Title"
+msgstr ""
+
+#: inc/customizer.php:2005
+msgid "Add Comment Button Text"
+msgstr ""
+
+#: inc/customizer.php:2018
+msgid "Comment Form Width"
+msgstr ""
+
+#: inc/customizer.php:2019
+msgid "Enter a value in %. Example:50%"
+msgstr ""
+
+#: inc/customizer.php:2021
+msgid "100%"
+msgstr ""
+
+#: inc/customizer.php:2029
+msgid "Grid Layout Settings"
+msgstr ""
+
+#: inc/customizer.php:2153
+msgid "Display Grid Posts"
+msgstr ""
+
+#: inc/customizer.php:2194
+msgid "Grid Post Content"
+msgstr ""
+
+#: inc/customizer.php:2209
+msgid "Grid Featured Image Border Radius"
+msgstr ""
+
+#: inc/customizer.php:2225
+msgid "Grid Featured Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:2237
+msgid "Other Settings"
+msgstr ""
+
+#: inc/customizer.php:2244
+#: inc/getstart/getstart.php:157
+msgid "General Settings"
+msgstr ""
+
+#: inc/customizer.php:2254
+msgid "Width Layouts"
+msgstr ""
+
+#: inc/customizer.php:2255
+msgid "Here you can change the width layout of Website."
+msgstr ""
+
+#: inc/customizer.php:2269
+msgid "Page Sidebar Layout"
+msgstr ""
+
+#: inc/customizer.php:2270
+msgid "Here you can change the sidebar layout for pages. "
+msgstr ""
+
+#: inc/customizer.php:2285
+msgid "Show / Hide Page Breadcrumb"
+msgstr ""
+
+#: inc/customizer.php:2296
+msgid "Pre-Loader"
+msgstr ""
+
+#: inc/customizer.php:2305
+msgid "Pre-Loader Background Color"
+msgstr ""
+
+#: inc/customizer.php:2314
+msgid "Pre-Loader Border Color"
+msgstr ""
+
+#: inc/customizer.php:2323
+msgid "Preloader Background Image"
+msgstr ""
+
+#: inc/customizer.php:2333
+msgid "Bradcrumbs Alignment"
+msgstr ""
+
+#: inc/customizer.php:2344
+msgid "404 Page Settings"
+msgstr ""
+
+#: inc/customizer.php:2354
+#: inc/customizer.php:2401
+msgid "Add Title"
+msgstr ""
+
+#: inc/customizer.php:2368
+#: inc/customizer.php:2415
+msgid "Add Text"
+msgstr ""
+
+#: inc/customizer.php:2391
+msgid "No Results Page Settings"
+msgstr ""
+
+#: inc/customizer.php:2403
+#: no-results.php:9
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/customizer.php:2417
+#: no-results.php:14
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: inc/customizer.php:2425
+msgid "Social Icons Settings"
+msgstr ""
+
+#: inc/customizer.php:2448
+msgid "Icon Padding"
+msgstr ""
+
+#: inc/customizer.php:2487
+msgid "Responsive Media"
+msgstr ""
+
+#: inc/customizer.php:2497
+msgid "Show / Hide Banner"
+msgstr ""
+
+#: inc/customizer.php:2507
+msgid "Show / Hide Scroll To Top"
+msgstr ""
+
+#: inc/customizer.php:2517
+msgid "Show / Hide Sidebar"
+msgstr ""
+
+#: inc/customizer.php:2527
+msgid "Show / Hide Preloader"
+msgstr ""
+
+#: inc/customizer.php:2537
+msgid "Add Open Menu Icon"
+msgstr ""
+
+#: inc/customizer.php:2550
+msgid "Add Close Menu Icon"
+msgstr ""
+
+#: inc/customizer.php:2562
+msgid "Toggle Button Bg Color"
+msgstr ""
+
+#: inc/customizer.php:2568
+msgid "WooCommerce Layout"
+msgstr ""
+
+#: inc/customizer.php:2584
+msgid "Show / Hide Shop Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:2594
+msgid "Shop Page Sidebar Layout"
+msgstr ""
+
+#: inc/customizer.php:2613
+msgid "Show / Hide Single Product Sidebar"
+msgstr ""
+
+#: inc/customizer.php:2623
+msgid "Single Product Sidebar Layout"
+msgstr ""
+
+#: inc/customizer.php:2637
+msgid "Products Per Page"
+msgstr ""
+
+#: inc/customizer.php:2638
+#: inc/customizer.php:2655
+msgid "Display on shop page"
+msgstr ""
+
+#: inc/customizer.php:2654
+msgid "Products Per Row"
+msgstr ""
+
+#: inc/customizer.php:2671
+msgid "Products Padding Top Bottom"
+msgstr ""
+
+#: inc/customizer.php:2685
+msgid "Products Padding Left Right"
+msgstr ""
+
+#: inc/customizer.php:2701
+msgid "Products Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:2718
+msgid "Products Border Radius"
+msgstr ""
+
+#: inc/customizer.php:2734
+msgid "Products Button Border Radius"
+msgstr ""
+
+#: inc/customizer.php:2749
+msgid "Products Button Padding Top Bottom"
+msgstr ""
+
+#: inc/customizer.php:2763
+msgid "Products Button Padding Left Right"
+msgstr ""
+
+#: inc/customizer.php:2777
+msgid "Sale Font Size"
+msgstr ""
+
+#: inc/customizer.php:2793
+msgid "Sale Badge Position"
+msgstr ""
+
+#: inc/customizer.php:2806
+msgid "Sale Padding Top Bottom"
+msgstr ""
+
+#: inc/customizer.php:2820
+msgid "Sale Padding Left Right"
+msgstr ""
+
+#: inc/customizer.php:2835
+msgid "Sale Border Radius"
+msgstr ""
+
+#: inc/customizer.php:2852
+msgid "Show / Hide Related product"
+msgstr ""
+
+#: inc/customizer.php:2933
+msgid "LMS EDUCATION PRO"
+msgstr ""
+
+#: inc/customizer.php:2941
+msgid "DOCUMENTATION"
+msgstr ""
+
+#: inc/customizer.php:2942
+msgid "DOCS"
+msgstr ""
+
+#: inc/getstart/getstart.php:5
+msgid "About LMS Education Courses "
+msgstr ""
+
+#: inc/getstart/getstart.php:24
+msgid "Welcome to LMS Education Courses "
+msgstr ""
+
+#: inc/getstart/getstart.php:24
+#: inc/tgm/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr ""
+
+#: inc/getstart/getstart.php:25
+msgid "All our WordPress themes are modern, minimalist, 100% responsive, seo-friendly,feature-rich, and multipurpose that best suit designers, bloggers and other professionals who are working in the creative fields."
+msgstr ""
+
+#: inc/getstart/getstart.php:35
+msgid "TRY PREMIUM"
+msgstr ""
+
+#: inc/getstart/getstart.php:36
+msgid "LMS EDUCATION COURSES THEME"
+msgstr ""
+
+#: inc/getstart/getstart.php:42
+msgid "GET THE FLAT DISCOUNT OF"
+msgstr ""
+
+#: inc/getstart/getstart.php:43
+msgid "20%"
+msgstr ""
+
+#: inc/getstart/getstart.php:46
+msgid "\"VWPRO20\""
+msgstr ""
+
+#: inc/getstart/getstart.php:47
+msgid "USE COUPON CODE"
+msgstr ""
+
+#: inc/getstart/getstart.php:49
+msgid "UPGRADE TO PRO"
+msgstr ""
+
+#: inc/getstart/getstart.php:60
+msgid "Setup With Customizer"
+msgstr ""
+
+#: inc/getstart/getstart.php:62
+msgid "Get Premium"
+msgstr ""
+
+#: inc/getstart/getstart.php:63
+msgid "Free Vs Premium"
+msgstr ""
+
+#: inc/getstart/getstart.php:64
+#: inc/getstart/getstart.php:196
+msgid "Get 250+ Themes Bundle at $99"
+msgstr ""
+
+#: inc/getstart/getstart.php:87
+msgid "Skip"
+msgstr ""
+
+#: inc/getstart/getstart.php:96
+msgid "Lite Theme Information"
+msgstr ""
+
+#: inc/getstart/getstart.php:98
+msgid "LMS Education Courses is a website template designed especially for schools and education related websites. Its a special design that helps you create an online space for learning, just like a classroom but on the internet. Imagine it as a tool that turns your website into an interactive and organized learning hub. With this theme, you can easily offer different courses, like you would in a real school, making it perfect for teachers, tutors, or anyone who wants to share knowledge. This theme is compatible with Tutor LMS Plugin and Woocommerce plugin. This theme can be used by university, high school, school management system,learning management system, e-learning, online lessons,lms dashboard ,moodle, online classes, Online Learning Platform, training, e-learning, virtual classroom, educational portal, training center, coaching platform, skill development, academy ,udemy. Whether you are a teacher, instructor, trainer, tutor or mentor, this theme works well for everyone. This is online student portal that provides excellent working with advance online courses sell feature. The theme provides a user-friendly setup, so you dont need to be a tech expert to use it. Its designed to be as easy as possible, even if youre not familiar with complicated website stuff. The coolest part is that your students can access the courses from anywhere, anytime. Its like carrying a school in your pocket! The theme also helps you keep things organized – you can have different sections for various subjects, assignments, and even a way for students to interact with each other. This theme is a fantastic way to bring education to the digital world, making it accessible and enjoyable for everyone interested in expanding their knowledge. So, if you want to create an online learning space hassle-free, this theme is your go-to tool."
+msgstr ""
+
+#: inc/getstart/getstart.php:100
+msgid "Theme Documentation"
+msgstr ""
+
+#: inc/getstart/getstart.php:101
+msgid "If you need any assistance regarding setting up and configuring the Theme, our documentation is there."
+msgstr ""
+
+#: inc/getstart/getstart.php:103
+#: inc/getstart/getstart.php:178
+#: inc/getstart/getstart.php:448
+msgid "Documentation"
+msgstr ""
+
+#: inc/getstart/getstart.php:106
+msgid "Theme Customizer"
+msgstr ""
+
+#: inc/getstart/getstart.php:107
+msgid "To begin customizing your website, start by clicking \"Customize\"."
+msgstr ""
+
+#: inc/getstart/getstart.php:109
+msgid "Customizing"
+msgstr ""
+
+#: inc/getstart/getstart.php:112
+msgid "Having Trouble, Need Support?"
+msgstr ""
+
+#: inc/getstart/getstart.php:113
+msgid "Our dedicated team is well prepared to help you out in case of queries and doubts regarding our theme."
+msgstr ""
+
+#: inc/getstart/getstart.php:115
+msgid "Support Forum"
+msgstr ""
+
+#: inc/getstart/getstart.php:118
+msgid "Reviews & Testimonials"
+msgstr ""
+
+#: inc/getstart/getstart.php:119
+msgid "All the features and aspects of this WordPress Theme are phenomenal. I'd recommend this theme to all."
+msgstr ""
+
+#: inc/getstart/getstart.php:121
+msgid "Reviews"
+msgstr ""
+
+#: inc/getstart/getstart.php:125
+msgid "Link to customizer"
+msgstr ""
+
+#: inc/getstart/getstart.php:130
+msgid "Upload your logo"
+msgstr ""
+
+#: inc/getstart/getstart.php:133
+msgid "Post settings"
+msgstr ""
+
+#: inc/getstart/getstart.php:148
+msgid "Menus"
+msgstr ""
+
+#: inc/getstart/getstart.php:151
+msgid "Footer Widget"
+msgstr ""
+
+#: inc/getstart/getstart.php:160
+msgid "Footer Text"
+msgstr ""
+
+#: inc/getstart/getstart.php:167
+msgid "How to set up Home Page Template"
+msgstr ""
+
+#: inc/getstart/getstart.php:169
+msgid "Follow these instructions to setup Home page."
+msgstr ""
+
+#: inc/getstart/getstart.php:170
+msgid "1. Create a new page :"
+msgstr ""
+
+#: inc/getstart/getstart.php:170
+#: inc/getstart/getstart.php:174
+msgid " Go to "
+msgstr ""
+
+#: inc/getstart/getstart.php:171
+msgid " Dashboard >> Pages >> Add New Page"
+msgstr ""
+
+#: inc/getstart/getstart.php:172
+msgid "Name it as \"Home\" then select the template \"Custom Home Page\"."
+msgstr ""
+
+#: inc/getstart/getstart.php:174
+msgid "2. Set the front page:"
+msgstr ""
+
+#: inc/getstart/getstart.php:175
+msgid " Settings >> Reading "
+msgstr ""
+
+#: inc/getstart/getstart.php:176
+msgid "Select the option of Static Page, now select the page you created to be the homepage, while another page to be your default page."
+msgstr ""
+
+#: inc/getstart/getstart.php:178
+msgid " Once you are done with setup, then follow the"
+msgstr ""
+
+#: inc/getstart/getstart.php:185
+msgid "Premium Theme Information"
+msgstr ""
+
+#: inc/getstart/getstart.php:188
+msgid "The LMS Education WordPress Theme stands as an innovative solution meticulously designed for educators and institutions committed to providing an outstanding online learning environment. Engineered with precision, this theme seamlessly integrates with the Tutor LMS plugin, offering a flexible framework adaptable to a wide range of educational needs. The theme is constructed on a robust foundation and ensures optimal performance and responsiveness across diverse devices. Notably, it provides extensive customization options, granting users control over color schemes, typography, and layout settings. This adaptability empowers administrators to craft a distinctive and visually compelling learning space aligned with their brand identity. Functionality is a primary strength, featuring advanced course management, student profiles, progress tracking, and interactive quiz capabilities through the Tutor LMS plugin. These attributes empower educators to deliver dynamic and immersive learning experiences. Seamless social media integration facilitates easy content sharing across different platforms. From a technical standpoint, the theme places a premium on search engine optimization (SEO), ensuring that educational content ranks prominently in search results. The Tutor LMS Education WordPress Theme stands at the forefront of online education solutions, offering technical excellence, seamless LMS integration, customization versatility, and rich features—an ideal choice for those aiming to establish a premium, user-centric, and technologically advanced online learning presence."
+msgstr ""
+
+#: inc/getstart/getstart.php:193
+msgid "Live Demo"
+msgstr ""
+
+#: inc/getstart/getstart.php:194
+msgid "Buy Pro"
+msgstr ""
+
+#: inc/getstart/getstart.php:195
+msgid "Pro Documentation"
+msgstr ""
+
+#: inc/getstart/getstart.php:205
+msgid "Theme Features"
+msgstr ""
+
+#: inc/getstart/getstart.php:212
+msgid "Free Themes"
+msgstr ""
+
+#: inc/getstart/getstart.php:213
+msgid "Premium Themes"
+msgstr ""
+
+#: inc/getstart/getstart.php:218
+msgid "Theme Customization"
+msgstr ""
+
+#: inc/getstart/getstart.php:223
+msgid "Responsive Design"
+msgstr ""
+
+#: inc/getstart/getstart.php:228
+msgid "Logo Upload"
+msgstr ""
+
+#: inc/getstart/getstart.php:233
+msgid "Social Media Links"
+msgstr ""
+
+#: inc/getstart/getstart.php:238
+msgid "Slider / Banner Settings"
+msgstr ""
+
+#: inc/getstart/getstart.php:239
+msgid "Slider"
+msgstr ""
+
+#: inc/getstart/getstart.php:240
+msgid "Banner"
+msgstr ""
+
+#: inc/getstart/getstart.php:243
+msgid "Number of Slides"
+msgstr ""
+
+#: inc/getstart/getstart.php:248
+msgid "Template Pages"
+msgstr ""
+
+#: inc/getstart/getstart.php:250
+msgid "13"
+msgstr ""
+
+#: inc/getstart/getstart.php:253
+msgid "Home Page Template"
+msgstr ""
+
+#: inc/getstart/getstart.php:254
+#: inc/getstart/getstart.php:255
+#: inc/getstart/getstart.php:265
+msgid "1"
+msgstr ""
+
+#: inc/getstart/getstart.php:258
+msgid "Theme sections"
+msgstr ""
+
+#: inc/getstart/getstart.php:259
+msgid "2"
+msgstr ""
+
+#: inc/getstart/getstart.php:260
+msgid "12"
+msgstr ""
+
+#: inc/getstart/getstart.php:263
+msgid "Contact us Page Template"
+msgstr ""
+
+#: inc/getstart/getstart.php:268
+msgid "Blog Templates & Layout"
+msgstr ""
+
+#: inc/getstart/getstart.php:270
+msgid "3(Full width/Left/Right Sidebar)"
+msgstr ""
+
+#: inc/getstart/getstart.php:273
+msgid "Unlimited Courses & Category"
+msgstr ""
+
+#: inc/getstart/getstart.php:278
+msgid "Single Course page"
+msgstr ""
+
+#: inc/getstart/getstart.php:283
+msgid "Color Pallete For Particular Sections"
+msgstr ""
+
+#: inc/getstart/getstart.php:288
+msgid "Global Color Option"
+msgstr ""
+
+#: inc/getstart/getstart.php:293
+msgid "Section Reordering"
+msgstr ""
+
+#: inc/getstart/getstart.php:298
+msgid "Demo Importer"
+msgstr ""
+
+#: inc/getstart/getstart.php:303
+msgid "Allow To Set Site Title, Tagline, Logo"
+msgstr ""
+
+#: inc/getstart/getstart.php:308
+msgid "Enable Disable Options On All Sections, Logo"
+msgstr ""
+
+#: inc/getstart/getstart.php:313
+msgid "Full Documentation"
+msgstr ""
+
+#: inc/getstart/getstart.php:318
+msgid "Latest WordPress Compatibility"
+msgstr ""
+
+#: inc/getstart/getstart.php:323
+msgid "Woo-Commerce Compatibility"
+msgstr ""
+
+#: inc/getstart/getstart.php:328
+msgid "Support 3rd Party Plugins"
+msgstr ""
+
+#: inc/getstart/getstart.php:333
+msgid "Secure and Optimized Code"
+msgstr ""
+
+#: inc/getstart/getstart.php:338
+msgid "Exclusive Functionalities"
+msgstr ""
+
+#: inc/getstart/getstart.php:343
+msgid "Section Enable / Disable"
+msgstr ""
+
+#: inc/getstart/getstart.php:348
+msgid "Section Google Font Choices"
+msgstr ""
+
+#: inc/getstart/getstart.php:353
+msgid "Gallery"
+msgstr ""
+
+#: inc/getstart/getstart.php:358
+msgid "Simple & Mega Menu Option"
+msgstr ""
+
+#: inc/getstart/getstart.php:363
+msgid "Support to add custom CSS / JS "
+msgstr ""
+
+#: inc/getstart/getstart.php:368
+msgid "Shortcodes"
+msgstr ""
+
+#: inc/getstart/getstart.php:373
+msgid "Custom Background, Colors, Header, Logo & Menu"
+msgstr ""
+
+#: inc/getstart/getstart.php:378
+msgid "Premium Membership"
+msgstr ""
+
+#: inc/getstart/getstart.php:383
+msgid "Budget Friendly Value"
+msgstr ""
+
+#: inc/getstart/getstart.php:388
+msgid "Priority Error Fixing"
+msgstr ""
+
+#: inc/getstart/getstart.php:393
+msgid "Custom Feature Addition"
+msgstr ""
+
+#: inc/getstart/getstart.php:398
+msgid "All Access Theme Pass"
+msgstr ""
+
+#: inc/getstart/getstart.php:403
+msgid "Seamless Customer Support"
+msgstr ""
+
+#: inc/getstart/getstart.php:408
+msgid "WordPress 6.4 or later"
+msgstr ""
+
+#: inc/getstart/getstart.php:413
+msgid "PHP 8.2 or 8.3"
+msgstr ""
+
+#: inc/getstart/getstart.php:418
+msgid "MySQL 5.6 (or greater) | MariaDB 10.0 (or greater)"
+msgstr ""
+
+#: inc/getstart/getstart.php:425
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: inc/getstart/getstart.php:435
+msgid "WP Theme Bundle"
+msgstr ""
+
+#: inc/getstart/getstart.php:436
+msgid "Enhance your website effortlessly with our WP Theme Bundle. Get access to 250+ premium WordPress themes and 5+ powerful plugins, all designed to meet diverse business needs. Enjoy seamless integration with any plugins, ultimate customization flexibility, and regular updates to keep your site current and secure. Plus, benefit from our dedicated customer support, ensuring a smooth and professional web experience."
+msgstr ""
+
+#: inc/getstart/getstart.php:438
+msgid "Features:"
+msgstr ""
+
+#: inc/getstart/getstart.php:439
+msgid "250+ Premium Themes & 5+ Plugins."
+msgstr ""
+
+#: inc/getstart/getstart.php:440
+msgid "Seamless Integration."
+msgstr ""
+
+#: inc/getstart/getstart.php:441
+msgid "Customization Flexibility."
+msgstr ""
+
+#: inc/getstart/getstart.php:442
+msgid "Regular Updates."
+msgstr ""
+
+#: inc/getstart/getstart.php:443
+msgid "Dedicated Support."
+msgstr ""
+
+#: inc/getstart/getstart.php:445
+msgid "Upgrade now and give your website the professional edge it deserves, all at an unbeatable price of $99!"
+msgstr ""
+
+#: inc/getstart/getstart.php:447
+msgid "Buy Now"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:40
+#: inc/tgm/tgm.php:10
+msgid "Ibtana - WordPress Website Builder"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:43
+msgid "It is recommended that you install the Ibtana - WordPress Website Builder plugin to show advance blocks and templates on pages"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:53
+#: inc/getstart/plugin-activation.php:249
+msgid "Installing"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:54
+#: inc/getstart/plugin-activation.php:250
+msgid "Activating"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:55
+#: inc/getstart/plugin-activation.php:251
+msgid "Error"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:129
+#: inc/getstart/plugin-activation.php:325
+msgid "Install %s Now"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:131
+#: inc/getstart/plugin-activation.php:327
+msgid "Install & Activate"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:148
+#: inc/getstart/plugin-activation.php:344
+msgid "Activate %s Now"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:150
+#: inc/getstart/plugin-activation.php:346
+#: inc/tgm/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:153
+#: inc/getstart/plugin-activation.php:349
+#: inc/tgm/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:236
+msgid "Ibtana - Ecommerce Product Addons"
+msgstr ""
+
+#: inc/getstart/plugin-activation.php:239
+msgid "It is recommended that you install the Ibtana - Ecommerce Product Addons plugin to show advance Products blocks and templates on pages"
+msgstr ""
+
+#: inc/icon-picker.php:19
+msgctxt "placeholder"
+msgid "Icon"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:19
+msgid "Logo Size"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:40
+msgid "Logo Width"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:53
+msgid "Logo Height"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:66
+msgid "Logo Padding"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:80
+msgid "Logo Margin"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:95
+msgid "Show / Hide Site Title"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:105
+msgid "Site Title Font Size"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:120
+msgid "Site Title Color"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:133
+msgid "Show / Hide Site Tagline"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:142
+msgid "Site Tagline Font Size"
+msgstr ""
+
+#: inc/logo/logo-resizer.php:157
+msgid "Site Tagline Color"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:352
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:386
+#: inc/tgm/class-tgm-plugin-activation.php:827
+#: inc/tgm/class-tgm-plugin-activation.php:2533
+#: inc/tgm/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:387
+#: inc/tgm/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:388
+#: inc/tgm/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/tgm/class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:934
+#: inc/tgm/class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:1121
+#: inc/tgm/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/tgm/class-tgm-plugin-activation.php:1982
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/tgm/class-tgm-plugin-activation.php:2342
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2388
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2392
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2396
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2400
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2603
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2608
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2614
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3498
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/tgm/class-tgm-plugin-activation.php:3501
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3503
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3512
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3520
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/tgm.php:17
+msgid "Tutor LMS – eLearning and online course solution"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:10
+msgid "VW About us"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:11
+msgid "Widget for about us section in sidebar"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:56
+#: inc/themes-widgets/contact-us-widget.php:59
+#: inc/themes-widgets/social-icon.php:58
+msgid "Title:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:60
+msgid "Author Name:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:64
+msgid "Designation:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:68
+msgid "Description:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:72
+msgid "Button Text:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:76
+msgid "Button Url:"
+msgstr ""
+
+#: inc/themes-widgets/about-us-widget.php:80
+msgid "Image Url:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:10
+msgid "VW Contact us"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:11
+msgid "Widget for contact us section in sidebar"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:30
+msgid "Phone Number: "
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:31
+msgid "Email ID: "
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:32
+msgid "Address: "
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:33
+msgid "Opening Time: "
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:63
+msgid "Phone Number:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:67
+msgid "Email id:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:71
+msgid "Address:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:75
+msgid "Opening Time:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:79
+msgid "Longitude:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:83
+msgid "Latitude:"
+msgstr ""
+
+#: inc/themes-widgets/contact-us-widget.php:87
+msgid "Contact Form Shortcode:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:11
+msgid "VW Social Icon"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:12
+msgid "Widget for Social icons section"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:30
+msgid "Facebook"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:31
+msgid "Twitter"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:32
+msgid "Linkedin"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:33
+msgid "Pinterest"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:34
+msgid "Tumblr"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:35
+msgid "Instagram"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:36
+msgid "Youtube"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:62
+msgid "Facebook:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:66
+msgid "Twitter:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:70
+msgid "Linkedin:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:74
+msgid "Instagram:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:78
+msgid "Pinterest:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:82
+msgid "Tumblr:"
+msgstr ""
+
+#: inc/themes-widgets/social-icon.php:86
+msgid "Youtube:"
+msgstr ""
+
+#: inc/typography/ctypo.php:27
+msgid "Theme Typography"
+msgstr ""
+
+#: inc/typography/ctypo.php:31
+msgid "Content Typography"
+msgstr ""
+
+#: inc/typography/ctypo.php:36
+msgid "Headings Typography"
+msgstr ""
+
+#: inc/typography/ctypo.php:41
+msgid "Global Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:49
+msgid "Highlight Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:50
+msgid "It will change the highlight color in one click."
+msgstr ""
+
+#: inc/typography/ctypo.php:138
+msgid "Paragraph Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:139
+#: inc/typography/ctypo.php:145
+msgid "Select how you want your paragraphs to appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:144
+msgid "Paragraph Typography"
+msgstr ""
+
+#: inc/typography/ctypo.php:165
+msgid "Anchor Tag Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:166
+#: inc/typography/ctypo.php:172
+msgid "Select how you want your a tag to appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:171
+msgid "Anchor Tag Typography"
+msgstr ""
+
+#: inc/typography/ctypo.php:192
+msgid "Heading 1 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:193
+#: inc/typography/ctypo.php:199
+msgid "Select how heading 1 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:198
+msgid "Heading 1"
+msgstr ""
+
+#: inc/typography/ctypo.php:219
+msgid "Heading 2 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:220
+#: inc/typography/ctypo.php:226
+msgid "Select how heading 2 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:225
+msgid "Heading 2"
+msgstr ""
+
+#: inc/typography/ctypo.php:246
+msgid "Heading 3 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:247
+#: inc/typography/ctypo.php:253
+msgid "Select how heading 3 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:252
+msgid "Heading 3"
+msgstr ""
+
+#: inc/typography/ctypo.php:273
+msgid "Heading 4 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:274
+#: inc/typography/ctypo.php:280
+msgid "Select how heading 4 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:279
+msgid "Heading 4"
+msgstr ""
+
+#: inc/typography/ctypo.php:300
+msgid "Heading 5 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:301
+#: inc/typography/ctypo.php:307
+msgid "Select how heading 5 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:306
+msgid "Heading 5"
+msgstr ""
+
+#: inc/typography/ctypo.php:327
+msgid "Heading 6 Color"
+msgstr ""
+
+#: inc/typography/ctypo.php:328
+#: inc/typography/ctypo.php:334
+msgid "Select how heading 6 should appear."
+msgstr ""
+
+#: inc/typography/ctypo.php:333
+msgid "Heading 6"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:48
+msgid "Font Color"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:49
+msgid "Font Family"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:50
+msgid "Font Size"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:51
+msgid "Font Weight"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:52
+msgid "Font Style"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:53
+msgid "Line Height"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:54
+msgid "Letter Spacing"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:243
+msgid "No Fonts"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:244
+msgid "Abril Fatface"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:245
+msgid "Acme"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:246
+msgid "Anton"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:247
+msgid "Architects Daughter"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:248
+msgid "Arimo"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:249
+msgid "Arsenal"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:250
+msgid "Arvo"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:251
+msgid "Alegreya"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:252
+msgid "Alfa Slab One"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:253
+msgid "Averia Serif Libre"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:254
+msgid "Bangers"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:255
+msgid "Boogaloo"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:256
+msgid "Bad Script"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:257
+msgid "Bitter"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:258
+msgid "Bree Serif"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:259
+msgid "BenchNine"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:260
+msgid "Cabin"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:261
+msgid "Cardo"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:262
+msgid "Courgette"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:263
+msgid "Cherry Swash"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:264
+msgid "Cormorant Garamond"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:265
+msgid "Crimson Text"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:266
+msgid "Cuprum"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:267
+msgid "Cookie"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:268
+msgid "Chewy"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:282
+msgid "No Fonts weight"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:283
+msgid "Thin"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:284
+msgid "Light"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:285
+#: inc/typography/customize/control-typography.php:303
+msgid "Normal"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:286
+msgid "Medium"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:287
+msgid "Bold"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:288
+msgid "Ultra Bold"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:302
+msgid "No Fonts Style"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:304
+msgid "Italic"
+msgstr ""
+
+#: inc/typography/customize/control-typography.php:305
+msgid "Oblique"
+msgstr ""
+
+#: no-results.php:12
+msgid "Ready to publish your first post? Get started here."
+msgstr ""
+
+#: no-results.php:17
+msgid "Dont worry&hellip it happens to the best of us."
+msgstr ""
+
+#: no-results.php:19
+msgid "Back to Home Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Custom Home Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Ibtana Page Template"
+msgstr ""
+
+#. translators: %s: search term
+#: search.php:13
+msgid "Results For: %s"
+msgstr ""
+
+#: searchform.php:11
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search"
+msgstr ""
+
+#: searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:36
+msgid "Dropdown Categories"
+msgstr ""
+
+#: sidebar.php:42
+msgid "Tag Cloud"
+msgstr ""
+
+#: template-parts/content-audio.php:53
+#: template-parts/content-gallery.php:42
+#: template-parts/content-image.php:40
+#: template-parts/content-image.php:85
+#: template-parts/content-image.php:131
+#: template-parts/content-video.php:53
+#: template-parts/content.php:40
+#: template-parts/content.php:87
+#: template-parts/content.php:134
+#: template-parts/grid-layout.php:38
+#: template-parts/related-posts.php:60
+#: template-parts/single-post-layout.php:30
+msgid "0 Comment"
+msgstr ""
+
+#: template-parts/content-audio.php:53
+#: template-parts/content-gallery.php:42
+#: template-parts/content-image.php:40
+#: template-parts/content-image.php:85
+#: template-parts/content-image.php:131
+#: template-parts/content-video.php:53
+#: template-parts/content.php:40
+#: template-parts/content.php:87
+#: template-parts/content.php:134
+#: template-parts/grid-layout.php:38
+#: template-parts/related-posts.php:60
+#: template-parts/single-post-layout.php:30
+msgid "0 Comments"
+msgstr ""
+
+#: template-parts/content-audio.php:53
+#: template-parts/content-gallery.php:42
+#: template-parts/content-image.php:40
+#: template-parts/content-image.php:85
+#: template-parts/content-image.php:131
+#: template-parts/content-video.php:53
+#: template-parts/content.php:40
+#: template-parts/content.php:87
+#: template-parts/content.php:134
+#: template-parts/grid-layout.php:38
+#: template-parts/related-posts.php:60
+#: template-parts/single-post-layout.php:30
+msgid "% Comments"
+msgstr ""
+
+#: template-parts/header/navigation.php:13
+msgid "Open Button"
+msgstr ""
+
+#: template-parts/header/navigation.php:16
+msgid "Top Menu"
+msgstr ""
+
+#: template-parts/header/navigation.php:26
+msgid "Close Button"
+msgstr ""
+
+#: template-parts/image-layout.php:28
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/image-layout.php:33
+msgid "Edit"
+msgstr ""
+
+#: template-parts/single-post-layout.php:47
+msgid "Categories:"
+msgstr ""
+
+#: template-parts/single-post-layout.php:67
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr ""
+
+#: template-parts/single-post-layout.php:73
+msgid "Next post:"
+msgstr ""
+
+#: template-parts/single-post-layout.php:76
+msgid "Previous post:"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:32
+msgid "Checkout"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:54
+msgid "Your order"
+msgstr ""

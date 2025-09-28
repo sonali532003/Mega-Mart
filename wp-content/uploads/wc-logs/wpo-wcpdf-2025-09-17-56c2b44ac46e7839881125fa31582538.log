@@ -1,0 +1,2 @@
+2025-09-17T19:30:19+00:00 INFO Template setting migrated from E:/wamp64/www/wp_project/wordpress/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/templates/Simple to default/Simple
+2025-09-17T19:30:31+00:00 CRITICAL Table 'wp_project.wp_wcpdf_invoice_number' doesn't exist

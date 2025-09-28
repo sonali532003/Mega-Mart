@@ -1,0 +1,181 @@
+/* ---------Customizer--------- */
+#customize-theme-controls .customize-pane-parent{
+  overflow-x: hidden;
+}
+#accordion-section-educator_education_example_1 .accordion-section-title:after,
+#accordion-section-educator_education_doc_link .accordion-section-title:after,
+#accordion-section-educator_education_demo_link .accordion-section-title:after{
+  content: none;
+}
+.accordion-section-title button.accordion-trigger{
+  height: auto !important;
+}
+li#accordion-section-educator_education_example_1 h3, 
+li#accordion-section-educator_education_doc_link h3,
+li#accordion-section-educator_education_demo_link h3 {
+  background: #ffffff !important;
+  color: #006799 !important;
+  padding: 15px;
+  border-bottom: solid 1px #0073aa !important;
+}
+a.button.button-secondary.alignright {
+  background: #2271b1;
+  color: #ffffff;
+  border: solid 1px #0073aa;
+  font-size: 15px;
+  padding: 18px 10px;
+  margin-top: -9px;
+  line-height: 0;
+  min-height: 0;
+}
+a.button.button-secondary.alignright:hover{
+  background: #ffffff;
+  color: #2271b1;
+}
+
+/* ---------Excerpt & Logo --------- */
+input#_customize-input-logo_size,
+input#_customize-input-educator_education_excerpt_number,
+input#_customize-input-educator_education_wooproducts_border_radius,
+input#_customize-input-educator_education_wooproducts_box_shadow,
+input#_customize-input-educator_education_product_button_border_radius,
+input#_customize-input-educator_education_slider_speed_option{
+  width: 100%;
+}
+li#customize-control-logo_size {
+  background: #fff;
+  padding: 4px;
+}
+input#_customize-input-educator_education_button_padding_top_bottom,
+input#_customize-input-educator_education_button_padding_left_right,
+input#_customize-input-educator_education_button_border_radius,
+input#_customize-input-educator_education_copyright_padding,
+input#_customize-input-educator_education_scroll_font_size_icon,
+input#_customize-input-educator_education_footer_content_font_size,
+input#_customize-input-educator_education_excerpt_number,
+input#_customize-input-educator_education_slider_excerpt_length,
+input#_customize-input-educator_education_topbar_padding,
+input#_customize-input-educator_education_site_title_size_option,
+input#_customize-input-educator_education_site_tagline_size_option{
+	width: 30%;
+	float:right;
+}
+.customize-control-title{
+	display: inline-block;
+}
+ul#sub-accordion-section-educator_education_product_button_section{
+  border: none !important;
+}
+.customize-control-checkbox label {
+  font-weight: 600;
+  font-size: 14px;
+}
+/* Premium Features Css */
+#customize-control-educator_education_slider_premium_info, 
+#customize-control-educator_education_course_premium_info,
+#customize-control-educator_education_typography_premium_info,
+#customize-control-educator_education_theme_color_premium_info,
+#customize-control-educator_education_header_premium_info,
+#customize-control-educator_education_social_icons_premium_info,
+#customize-control-educator_education_menus_premium_info,
+#customize-control-educator_education_blog_post_premium_info,
+#customize-control-educator_education_theme_button_premium_info,
+#customize-control-educator_education_single_post_premium_info,
+#customize-control-educator_education_grid_post_premium_info,
+#customize-control-educator_education_related_post_premium_info,
+#customize-control-educator_education_left_right_premium_info,
+#customize-control-educator_education_noresult_found_premium_info,
+#customize-control-educator_education_404_page_premium_info,
+#customize-control-educator_education_responsive_premium_info,
+#customize-control-educator_education_footer_premium_info{
+  border-radius: 5px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 1px solid #a9a1a1;
+  box-shadow: 0px 0px 12px #a9a1a1;
+  width: auto;
+  margin-bottom: 25px;
+}
+#customize-control-educator_education_typography_premium_info p,
+#customize-control-educator_education_theme_color_premium_info p,
+#customize-control-educator_education_header_premium_info p,
+#customize-control-educator_education_social_icons_premium_info p,
+#customize-control-educator_education_menus_premium_info p,
+#customize-control-educator_education_blog_post_premium_info p,
+#customize-control-educator_education_theme_button_premium_info p,
+#customize-control-educator_education_single_post_premium_info p,
+#customize-control-educator_education_grid_post_premium_info p,
+#customize-control-educator_education_related_post_premium_info p,
+#customize-control-educator_education_left_right_premium_info p,
+#customize-control-educator_education_noresult_found_premium_info p,
+#customize-control-educator_education_404_page_premium_info p,
+#customize-control-educator_education_responsive_premium_info p,
+#customize-control-educator_education_footer_premium_info p{
+  padding-bottom: 20px;
+  margin: 0;
+}
+#customize-control-educator_education_slider_premium_info .customize-control-title,
+#customize-control-educator_education_course_premium_info .customize-control-title{
+  font-size: 18px;
+  font-weight: 800;
+  color: #000000;
+  border-bottom: 1px dashed #000000;
+  margin-bottom: 15px;
+}
+#customize-control-educator_education_slider_premium_info ul,
+#customize-control-educator_education_course_premium_info ul{
+  padding-left: 15px;
+  padding-bottom: 20px;
+}
+#customize-control-educator_education_slider_premium_info ul li,
+#customize-control-educator_education_course_premium_info ul li{
+  list-style: circle;
+  font-style: normal;
+}
+#customize-control-educator_education_slider_premium_info a,
+#customize-control-educator_education_course_premium_info a,
+#customize-control-educator_education_typography_premium_info a,
+#customize-control-educator_education_theme_color_premium_info a,
+#customize-control-educator_education_header_premium_info a,
+#customize-control-educator_education_social_icons_premium_info a,
+#customize-control-educator_education_menus_premium_info a,
+#customize-control-educator_education_blog_post_premium_info a,
+#customize-control-educator_education_theme_button_premium_info a,
+#customize-control-educator_education_single_post_premium_info a,
+#customize-control-educator_education_grid_post_premium_info a,
+#customize-control-educator_education_related_post_premium_info a,
+#customize-control-educator_education_left_right_premium_info a,
+#customize-control-educator_education_noresult_found_premium_info a,
+#customize-control-educator_education_404_page_premium_info a,
+#customize-control-educator_education_responsive_premium_info a,
+#customize-control-educator_education_footer_premium_info a{
+  color: #000000;
+  border: 1px solid #a9a1a1;
+  border-radius: 5px;
+  padding: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  font-style: normal;
+}
+#customize-control-educator_education_slider_premium_info a:hover,
+#customize-control-educator_education_course_premium_info a:hover,
+#customize-control-educator_education_typography_premium_info a:hover,
+#customize-control-educator_education_theme_color_premium_info a:hover,
+#customize-control-educator_education_header_premium_info a:hover,
+#customize-control-educator_education_social_icons_premium_info a:hover,
+#customize-control-educator_education_menus_premium_info a:hover,
+#customize-control-educator_education_blog_post_premium_info a:hover,
+#customize-control-educator_education_theme_button_premium_info a:hover,
+#customize-control-educator_education_single_post_premium_info a:hover,
+#customize-control-educator_education_grid_post_premium_info a:hover,
+#customize-control-educator_education_related_post_premium_info a:hover,
+#customize-control-educator_education_left_right_premium_info a:hover,
+#customize-control-educator_education_noresult_found_premium_info a:hover,
+#customize-control-educator_education_404_page_premium_info a:hover,
+#customize-control-educator_education_responsive_premium_info a:hover,
+#customize-control-educator_education_footer_premium_info a:hover{
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
